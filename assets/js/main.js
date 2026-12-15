@@ -168,6 +168,15 @@
         itemSelector: '.portfolio-item'
       });
 
+      // Certificate images load lazily, so re-run the layout as each one arrives
+      portfolioContainer.querySelectorAll('img').forEach(function(img) {
+        if (!img.complete) {
+          img.addEventListener('load', function() {
+            portfolioIsotope.layout();
+          });
+        }
+      });
+
       let portfolioFilters = select('#portfolio-flters li', true);
 
       on('click', '#portfolio-flters li', function(e) {

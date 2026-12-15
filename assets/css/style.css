@@ -256,10 +256,23 @@ h6 {
   }
 }
 
+@media (max-width: 991px) {
+  /* Keep the hero text in a fixed-width box so it does not shift as the typed line grows */
+  #hero .hero-container {
+    width: 100%;
+    min-width: 0;
+    padding: 0 24px;
+  }
+}
+
 @media (max-width: 768px) {
   #hero h1 {
     font-size: 28px;
     line-height: 36px;
+  }
+
+  #hero p {
+    font-size: 20px;
   }
 
   #hero h2 {
