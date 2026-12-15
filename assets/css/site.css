@@ -204,6 +204,7 @@ p { margin: 0 0 1em; }
 .contrib-item h4 { font-size: 1rem; color: var(--accent-dark); margin-bottom: 10px; }
 .contrib-item ul { margin: 0; padding-left: 18px; }
 .contrib-item li { margin-bottom: 6px; }
+.contrib-note { margin: 10px 0 0; color: var(--ink-soft); font-size: .92rem; }
 @media (max-width: 960px) { .contrib-grid { grid-template-columns: 1fr; } }
 
 /* ---------- certificates ---------- */
