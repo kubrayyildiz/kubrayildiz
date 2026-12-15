@@ -198,6 +198,14 @@ p { margin: 0 0 1em; }
 .case-result strong { display: block; color: var(--accent-dark); font-size: 1.3rem; }
 @media (max-width: 960px) { .case-grid { grid-template-columns: 1fr; } }
 
+.contrib { margin-top: 28px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+.contrib h3 { font-size: 1.2rem; margin-bottom: 18px; }
+.contrib-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.contrib-item h4 { font-size: 1rem; color: var(--accent-dark); margin-bottom: 10px; }
+.contrib-item ul { margin: 0; padding-left: 18px; }
+.contrib-item li { margin-bottom: 6px; }
+@media (max-width: 960px) { .contrib-grid { grid-template-columns: 1fr; } }
+
 /* ---------- certificates ---------- */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
 .chip {
