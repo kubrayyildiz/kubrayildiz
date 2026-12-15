@@ -172,6 +172,18 @@
     });
   }
 
+  /* ---------- reference request: prefill the contact form ---------- */
+  var refBtn = document.getElementById('ref-request');
+  var cform = document.getElementById('contact-form');
+  if (refBtn && cform) {
+    refBtn.addEventListener('click', function () {
+      cform.elements.subject.value = 'Reference contact request';
+      var msg = cform.elements.message;
+      if (!msg.value) { msg.value = 'Company:\nRole:\nWhich references I would like to contact:\n'; }
+      setTimeout(function () { cform.elements.name.focus({ preventScroll: true }); }, 400);
+    });
+  }
+
   /* ---------- contact form (Web3Forms, works on static hosting) ---------- */
   var form = document.getElementById('contact-form');
   if (form) {
