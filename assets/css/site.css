@@ -55,7 +55,7 @@ p { margin: 0 0 1em; }
 /* ---------- top bar ---------- */
 .topbar {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(251, 250, 247, 0.94);
+  background: var(--paper);
   border-bottom: 1px solid transparent;
   transition: border-color .2s, box-shadow .2s;
 }
