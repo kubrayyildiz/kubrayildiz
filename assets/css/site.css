@@ -323,3 +323,94 @@ body.no-scroll { overflow: hidden; }
   .meter-fill { transition: none; }
   .typer::after { animation: none; }
 }
+
+/* ---------- theme: circuit schematic + wiring harness ---------- */
+:root {
+  --w-red: #c8372d;
+  --w-blue: #2c6db5;
+  --w-yellow: #e0aa1f;
+  --w-green: #3b8f4e;
+  --w-black: #262b31;
+  --brass: #c49a3a;
+  --tape: #2a2f36;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+/* circuit traces behind the intro and the dark areas */
+.intro { background: url("../img/theme/circuit-light.svg") 0 0 / 320px 320px repeat; }
+.band-dark, .foot { background-image: url("../img/theme/circuit-dark.svg"); background-size: 320px 320px; }
+
+/* section heads: connector housing + harness leaving it */
+.head-tag { display: flex; align-items: center; margin-bottom: 14px; }
+.connector {
+  position: relative; flex: none; display: inline-flex; align-items: center;
+  font: 700 .8rem/1 var(--mono); letter-spacing: .08em; color: var(--white);
+  background: var(--w-black); padding: 8px 12px 8px 24px; border-radius: 5px 3px 3px 5px;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .25);
+}
+.pins {
+  position: absolute; left: 8px; top: 5px; bottom: 5px; width: 6px;
+  background: radial-gradient(circle, var(--brass) 2px, transparent 2.4px) 0 0 / 6px 6px repeat-y;
+}
+.harness {
+  flex: 0 1 260px; height: 15px; margin-left: -1px; border-radius: 0 8px 8px 0;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 52px, var(--tape) 52px 64px),
+    linear-gradient(to bottom,
+      var(--w-red) 0 3px, var(--w-blue) 3px 6px, var(--w-yellow) 6px 9px,
+      var(--w-green) 9px 12px, var(--w-black) 12px 15px);
+}
+.band-dark .harness { background:
+    repeating-linear-gradient(90deg, transparent 0 52px, #0d1a28 52px 64px),
+    linear-gradient(to bottom,
+      var(--w-red) 0 3px, var(--w-blue) 3px 6px, var(--w-yellow) 6px 9px,
+      var(--w-green) 9px 12px, #e9eef3 12px 15px); }
+.band-dark .connector { background: #0d1a28; }
+
+/* experience timeline: a taped wire bundle with ring terminals */
+.timeline { padding-left: 38px; }
+.timeline::before {
+  left: 4px; width: 12px; border-radius: 6px;
+  background:
+    repeating-linear-gradient(to bottom, transparent 0 74px, var(--tape) 74px 88px),
+    linear-gradient(to right,
+      var(--w-red) 0 2.4px, var(--w-blue) 2.4px 4.8px, var(--w-yellow) 4.8px 7.2px,
+      var(--w-green) 7.2px 9.6px, var(--w-black) 9.6px 12px);
+}
+.timeline .entry::before {
+  left: -40px; top: 3px; width: 20px; height: 20px;
+  background: radial-gradient(circle, var(--paper) 0 3.5px, var(--brass) 4px 100%);
+  border: 2px solid #8e6c22;
+}
+.entry-when { font-family: var(--mono); letter-spacing: .02em; border-radius: 4px; border-left: 4px solid var(--accent); }
+
+/* skill meters: insulated wires ending in a crimp terminal */
+.meter-track { height: 10px; overflow: visible; position: relative; background: #ddd8cd; box-shadow: inset 0 1px 2px rgba(0, 0, 0, .12); }
+.meter-fill { position: relative; background: var(--w-blue); box-shadow: inset 0 3px 0 rgba(255, 255, 255, .28); }
+.meter-fill::after {
+  content: ""; position: absolute; right: -10px; top: -3px; width: 12px; height: 16px;
+  border-radius: 2px 5px 5px 2px; background: linear-gradient(90deg, #8e6c22, var(--brass) 40%, #e7c879);
+}
+.meter:nth-child(5n+1) .meter-fill { background-color: var(--w-red); }
+.meter:nth-child(5n+2) .meter-fill { background-color: var(--w-blue); }
+.meter:nth-child(5n+3) .meter-fill { background-color: var(--w-yellow); }
+.meter:nth-child(5n+4) .meter-fill { background-color: var(--w-green); }
+.meter:nth-child(5n+5) .meter-fill { background-color: var(--w-black); }
+.meter-val { font-family: var(--mono); }
+
+/* certificate cards: a pin header along the top edge */
+.cert-link { position: relative; }
+.cert-link::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; z-index: 1;
+  background: repeating-linear-gradient(90deg, var(--w-black) 0 8px, var(--brass) 8px 14px);
+}
+.cert-kind { font-family: var(--mono); }
+
+/* reference initials: a round connector face */
+.ref-initials { border-radius: 12px; background: var(--w-black); box-shadow: inset 0 0 0 3px var(--brass); font-family: var(--mono); }
+
+@media (max-width: 600px) {
+  .harness { flex-basis: 150px; }
+  .timeline { padding-left: 32px; }
+  .timeline .entry::before { left: -34px; }
+}

@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kübra Yıldız Aktaş | Electrical &amp; Electronics Engineer</title>
+  <meta name="description" content="Electrical &amp; Electronics Engineer specializing in wiring harness design, component development, Capital/VESYS library management, Python automation, cost reduction and supplier management.">
+  <meta name="keywords" content="electrical engineer, wiring harness, Capital, VESYS, component library, Python automation, web developer, Bursa">
+  <meta name="theme-color" content="#16324f">
+
+  <link rel="canonical" href="https://kubrayyildiz.github.io/kubrayildiz/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kubrayyildiz.github.io/kubrayildiz/">
+  <meta property="og:title" content="Kübra Yıldız Aktaş | Electrical &amp; Electronics Engineer">
+  <meta property="og:description" content="Electrical &amp; Electronics Engineer specializing in wiring harness design, component development, Capital/VESYS library management and Python automation.">
+  <meta property="og:image" content="https://kubrayyildiz.github.io/kubrayildiz/assets/img/ky.jpeg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/img/1096090.png">
+  <link rel="apple-touch-icon" href="assets/img/1096090.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <header class="topbar" id="top">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#home">Kübra Yıldız Aktaş</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="menu-open"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/></svg></span><span class="menu-close"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/></svg></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#resume">Resume</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#references">References</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" id="home">
+      <div class="wrap intro-grid">
+        <div class="intro-text">
+          <p class="eyebrow">Bursa, Türkiye</p>
+          <h1>Kübra Yıldız Aktaş</h1>
+          <p class="role">I'm an <span class="typer" data-text="Electrical &amp; Electronics Engineer" aria-hidden="true"></span><span class="sr-only">Electrical &amp; Electronics Engineer</span></p>
+          <p class="intro-lead">Wiring harness design, component development and Capital/VESYS library management.</p>
+          <div class="intro-actions">
+            <a class="btn btn-solid" href="#contact">Get in touch</a>
+            <a class="btn btn-line" href="#resume">See my experience</a>
+          </div>
+          <div class="socials">
+          <a class="social" href="https://www.linkedin.com/in/k%C3%BCbra-y%C4%B1ld%C4%B1z-6530011b2/" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg><span>LinkedIn</span></a>
+          <a class="social" href="https://github.com/kubrayyildiz" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg><span>GitHub</span></a>
+          <a class="social" href="https://www.instagram.com/kbrayyildiz/" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/></svg><span>Instagram</span></a>
+          <a class="social" href="https://twitter.com/kbrayyildiz" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/></svg><span>Twitter</span></a>
+          </div>
+        </div>
+        <figure class="intro-photo">
+          <img src="assets/img/ky.jpeg" alt="Kübra Yıldız Aktaş" width="553" height="600" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" id="about">
+      <div class="wrap">
+        <header class="head">
+          <p class="head-kicker">01</p>
+          <h2>About</h2>
+        </header>
+        <p class="lede">Electrical &amp; Electronics Engineer specializing in wiring harness design, component development and Capital/VESYS library management. I cut component definition time from 1 hour to 15 minutes and reduced manual data transfer by 75% with Python automation. I led a cost reduction team that achieved &euro;750 savings per vehicle and reported results to senior management. I am skilled in supplier management, component selection and root cause analysis, turning complex technical problems into practical engineering solutions.</p>
+
+        <div class="about-grid">
+          <img class="about-photo" src="assets/img/ky-2.jpeg" alt="Kübra Yıldız Aktaş" width="674" height="900" loading="lazy" decoding="async">
+          <div>
+            <h3>Electrical-Electronics Engineer &amp; Automation Developer</h3>
+            <p class="muted">BSc in Electrical and Electronics Engineering, Kahramanmaraş Sütçü İmam University (2019 – 2022). I combine engineering and coding to automate manual work.</p>
+            <dl class="facts">
+              <div><dt>Birthday</dt><dd>27 March 2000</dd></div>
+              <div><dt>City</dt><dd>Bursa, Türkiye</dd></div>
+              <div><dt>Driving Licence</dt><dd>B</dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:kubrayildiz_27@hotmail.com">kubrayildiz_27@hotmail.com</a></dd></div>
+              <div class="facts-wide"><dt>Languages</dt><dd>Turkish, English (Intermediate, B1 Certificate)</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-tint" id="skills">
+      <div class="wrap">
+        <header class="head">
+          <p class="head-kicker">02</p>
+          <h2>Skills</h2>
+          <p class="head-sub">Engineering, process improvement and software skills I use every day, and keep improving by learning something new.</p>
+        </header>
+        <div class="two-col">
+          <div>
+            <h3 class="col-title">Engineering</h3>
+            <ul class="meters">
+            <li class="meter">
+              <div class="meter-label"><span>Capital Essentials / VESYS</span><span class="meter-val">95%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="Capital Essentials / VESYS" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:95%"></div></div>
+            </li>
+            <li class="meter">
+              <div class="meter-label"><span>Wiring Harness Design &amp; Analysis</span><span class="meter-val">95%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="Wiring Harness Design & Analysis" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:95%"></div></div>
+            </li>
+            <li class="meter">
+              <div class="meter-label"><span>Component Development</span><span class="meter-val">95%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="Component Development" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:95%"></div></div>
+            </li>
+            <li class="meter">
+              <div class="meter-label"><span>Siemens Teamcenter, NX &amp; SAP</span><span class="meter-val">80%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="Siemens Teamcenter, NX & SAP" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:80%"></div></div>
+            </li>
+            <li class="meter">
+              <div class="meter-label"><span>Kaizen, Root Cause Analysis &amp; Cost Reduction</span><span class="meter-val">85%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="Kaizen, Root Cause Analysis & Cost Reduction" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:85%"></div></div>
+            </li>
+            <li class="meter">
+              <div class="meter-label"><span>Microsoft Office</span><span class="meter-val">100%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="Microsoft Office" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:100%"></div></div>
+            </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="col-title">Software</h3>
+            <ul class="meters">
+            <li class="meter">
+              <div class="meter-label"><span>HTML</span><span class="meter-val">100%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="HTML" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:100%"></div></div>
+            </li>
+            <li class="meter">
+              <div class="meter-label"><span>CSS</span><span class="meter-val">100%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="CSS" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:100%"></div></div>
+            </li>
+            <li class="meter">
+              <div class="meter-label"><span>JavaScript</span><span class="meter-val">85%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="JavaScript" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:85%"></div></div>
+            </li>
+            <li class="meter">
+              <div class="meter-label"><span>Python</span><span class="meter-val">80%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="Python" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:80%"></div></div>
+            </li>
+            <li class="meter">
+              <div class="meter-label"><span>React</span><span class="meter-val">80%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="React" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:80%"></div></div>
+            </li>
+            <li class="meter">
+              <div class="meter-label"><span>C++</span><span class="meter-val">50%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="C++" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:50%"></div></div>
+            </li>
+            <li class="meter">
+              <div class="meter-label"><span>Industrial Automation</span><span class="meter-val">40%</span></div>
+              <div class="meter-track" role="progressbar" aria-label="Industrial Automation" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"><div class="meter-fill" style="--level:40%"></div></div>
+            </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="resume">
+      <div class="wrap">
+        <header class="head">
+          <p class="head-kicker">03</p>
+          <h2>Resume</h2>
+        </header>
+        <div class="resume-grid">
+          <div class="resume-side">
+            <div class="card">
+              <h3 class="col-title">Summary</h3>
+              <p>Electrical &amp; Electronics Engineer specializing in wiring harness design, component development and Capital/VESYS library management. Cut component definition time from 1 hour to 15 minutes and manual data transfer by 75% with Python automation. Led a cost reduction team achieving &euro;750 savings per vehicle. Skilled in supplier management and root cause analysis.</p>
+              <ul class="plain">
+                <li>Bursa, Türkiye</li>
+                <li>kubrayildiz_27@hotmail.com</li>
+                <li>Driving License: B</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3 class="col-title">Education</h3>
+              <article class="entry">
+                <p class="entry-when">2019 – 2022</p>
+                <h4>BSc in Electrical &amp; Electronics Engineering</h4>
+                <p class="entry-where">Kahramanmaraş Sütçü İmam University, Kahramanmaraş</p>
+                <p>Specialization in electronics, control systems, embedded systems and electrical circuit design. GPA: 2.81 / 4.00</p>
+              </article>
+              <article class="entry">
+                <p class="entry-when">2018 – 2019</p>
+                <h4>BSc in Electrical &amp; Electronics Engineering (1st year)</h4>
+                <p class="entry-where">Bandırma Onyedi Eylül University, Balıkesir</p>
+                <p>Transferred to Kahramanmaraş Sütçü İmam University.</p>
+              </article>
+            </div>
+
+            <div class="card">
+              <h3 class="col-title">Accomplishments</h3>
+              <ul class="ticks">
+                <li>Automated manual and operational tasks with software solutions, reducing man-hours and improving productivity.</li>
+                <li>Completed 3 Kaizen projects and earned the Major Kaizen Certification.</li>
+                <li>As Cost Reduction Team Leader, supported cost-saving opportunities and improvement activities.</li>
+                <li>Identified recurring issues in Capital design outputs, analyzed root causes and developed solutions to improve design processes.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="resume-main">
+            <h3 class="col-title">Professional Experience</h3>
+            <div class="timeline">
+              <article class="entry">
+                <p class="entry-when">October 2023 – November 2026</p>
+                <h4>Component Library Development Engineer</h4>
+                <p class="entry-where">Karsan Otomotiv, Bursa</p>
+                <ul>
+                  <li>Built a web-based checking assistant and cut the Capital library from ~3,500 to 2,500 parts, reducing component errors by ~15–20%.</li>
+                  <li>Built a Python automation integrating 3 supplier databases, finishing a 1-year data transfer for 2,500+ components in 3 months.</li>
+                  <li>Led a 15+ member Cost Reduction team with 20 implemented proposals, 3 Major Kaizen and 1 process Major Kaizen project.</li>
+                  <li>Cut component definition time from ~1 hour to 15 minutes for ~500 components with a new process and automation.</li>
+                  <li>Designed 2D wiring schematics for Jest, Ata and Atak in Capital Essentials and wrote harness design standards and checklists.</li>
+                  <li>Owned component selection and supplier meetings, analyzed SSH failures and reported &euro;750 per-vehicle savings to senior management.</li>
+                </ul>
+              </article>
+              <article class="entry">
+                <p class="entry-when">April 2023 – October 2023</p>
+                <h4>Project Engineer</h4>
+                <p class="entry-where">TMMPress Bakım Onarım, Bursa</p>
+                <ul>
+                  <li>Worked on the Ford Otosan G1 Press Line Installation Project, following press line installation and robotic automation integration on site.</li>
+                  <li>Supported testing and commissioning activities, helping to prevent unplanned line downtime during ramp-up.</li>
+                  <li>Improved commissioning and delivery timelines by ~10% by closely tracking daily activities, supplier work and product delivery status.</li>
+                </ul>
+              </article>
+              <article class="entry">
+                <p class="entry-when">June 2022 – February 2023</p>
+                <h4>Web Developer</h4>
+                <p class="entry-where">Epik Robotik, Gaziantep</p>
+                <ul>
+                  <li>Developed the admin panel (frontend &amp; backend) for a service robot, enabling centralized control and monitoring of robot functions.</li>
+                  <li>Built web interfaces with HTML, CSS, JavaScript and React and implemented backend logic using Python on Ubuntu.</li>
+                  <li>Collaborated with the robotics team to integrate web services into robotic applications and tracked development tasks using Asana.</li>
+                </ul>
+              </article>
+              <article class="entry">
+                <p class="entry-when">September 2021 – June 2022</p>
+                <h4>Web Developer</h4>
+                <p class="entry-where">Hexaops Yazılım, Kahramanmaraş</p>
+                <ul>
+                  <li>Designed and developed the frontend of the Özgüner Oyuncak e-commerce website, creating a responsive UI with HTML, CSS and JavaScript.</li>
+                  <li>Implemented the site's layout and interactions from scratch, translating design requirements into clean, maintainable code.</li>
+                  <li>Supported backend and general software development tasks using Python and C++ when needed.</li>
+                </ul>
+              </article>
+              <article class="entry">
+                <p class="entry-when">June 2021 – September 2021</p>
+                <h4>Maintenance &amp; Automation Intern</h4>
+                <p class="entry-where">Şölen Çikolata, Gaziantep</p>
+                <ul>
+                  <li>Supported troubleshooting and repair activities in the Maintenance &amp; Automation Department on high-speed production lines.</li>
+                  <li>Identified weight variation issues in a chocolate packaging machine and escalated them to the relevant team, enabling a permanent process fix.</li>
+                  <li>Helped speed up fault detection by assisting with root cause analysis and participating in Standard and Quick Kaizen activities.</li>
+                </ul>
+              </article>
+              <article class="entry">
+                <p class="entry-when">July 2020 – August 2020</p>
+                <h4>Electrical Engineering Intern</h4>
+                <p class="entry-where">TEİAŞ 12. Bölge Müdürlüğü, Gaziantep</p>
+                <ul>
+                  <li>Interned in high-voltage transmission systems at the TEİAŞ 12th Regional Directorate.</li>
+                  <li>Observed and documented faults in high-voltage power lines and substations.</li>
+                  <li>Assisted engineers in fault investigation and planned maintenance activities on transmission equipment.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-tint" id="certificates">
+      <div class="wrap">
+        <header class="head">
+          <p class="head-kicker">04</p>
+          <h2>Certificates &amp; Courses</h2>
+          <p class="head-sub">Certificates I have received and courses I have attended to improve myself.</p>
+        </header>
+        <div class="chips" role="group" aria-label="Filter certificates">
+          <button type="button" class="chip is-on" data-show="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-show="cert" aria-pressed="false">Certificates</button>
+          <button type="button" class="chip" data-show="course" aria-pressed="false">Courses</button>
+        </div>
+        <ul class="cert-grid">
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/Arduino_ile_Mikrodenetleyiciler_3_%28Sens%C3%B6rden_Veri_Okuma%29-Sertifika_77904-1.jpg" data-title="Arduino">
+              <img src="assets/img/thumbs/cert-01.jpg" alt="Arduino certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>Arduino</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/unity1.png" data-title="Unity 101">
+              <img src="assets/img/thumbs/cert-02.jpg" alt="Unity 101 certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>Unity 101</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/Genel_%C4%B0%C5%9F_Sa%C4%9Fl%C4%B1%C4%9F%C4%B1_ve_G%C3%BCvenli%C4%9Fi_-Sertifika_65389-1.jpg" data-title="İş Sağlığı ve Güvenliği">
+              <img src="assets/img/thumbs/cert-03.jpg" alt="Occupational health and safety certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>İş Sağlığı ve Güvenliği</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/deneyapsiber.png" data-title="Siber Güvenlik Eğitmenliği">
+              <img src="assets/img/thumbs/cert-04.jpg" alt="Cyber security trainer certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>Siber Güvenlik Eğitmenliği</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="course">
+            <a class="cert-link" href="assets/img/ky/gso.jpg.jpeg" data-title="Dijital Dönüşüm Uzmanlığı">
+              <img src="assets/img/thumbs/cert-05.jpg" alt="Digital transformation course" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Course</span>Dijital Dönüşüm Uzmanlığı</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/HTML5_ile_Web_Geli_tirme_Sertifika-1.jpg" data-title="HTML5">
+              <img src="assets/img/thumbs/cert-06.jpg" alt="HTML5 certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>HTML5</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="course">
+            <a class="cert-link" href="assets/img/ky/iha.jpg.jpeg" data-title="İha-1 Ehliyet">
+              <img src="assets/img/thumbs/cert-07.jpg" alt="IHA-1 licence" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Course</span>İha-1 Ehliyet</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="course">
+            <a class="cert-link" href="assets/img/ky/ing.jpg.jpeg" data-title="İngilizce">
+              <img src="assets/img/thumbs/cert-08.jpg" alt="English course" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Course</span>İngilizce</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/%C4%B0%C5%9Fe_Al%C4%B1m_S%C3%BCreci-Sertifika_65703-1.jpg" data-title="İşe Alım, Mülakat">
+              <img src="assets/img/thumbs/cert-09.jpg" alt="Recruitment process certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>İşe Alım, Mülakat</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/K%C3%BCbra%20Nur%20Y%C4%B1ld%C4%B1z-Arduino101-1.jpg" data-title="Arduino 101">
+              <img src="assets/img/thumbs/cert-10.jpg" alt="Arduino 101 certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>Arduino 101</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/K%C3%BCbra%20Nur%20Y%C4%B1ld%C4%B1z-React101-1.jpg" data-title="React">
+              <img src="assets/img/thumbs/cert-11.jpg" alt="React 101 certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>React</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/K%C3%BCbra%20Nur%20Y%C4%B1ld%C4%B1z-Siber%20G%C3%BCvenlik101-1.jpg" data-title="Siber Güvenlik">
+              <img src="assets/img/thumbs/cert-12.jpg" alt="Cyber security 101 certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>Siber Güvenlik</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/Liderlik_-Sertifika_65705-1.jpg" data-title="Liderlik">
+              <img src="assets/img/thumbs/cert-13.jpg" alt="Leadership certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>Liderlik</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="course">
+            <a class="cert-link" href="assets/img/ky/meb-sertifika-bilgileri-sorgulama-1.jpg" data-title="Arduino (MEB)">
+              <img src="assets/img/thumbs/cert-14.jpg" alt="MEB Arduino course certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Course</span>Arduino (MEB)</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/Python_Programlama___1-Sertifika_78993-1.jpg" data-title="Python">
+              <img src="assets/img/thumbs/cert-15.jpg" alt="Python certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>Python</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/Temel_Elektronik-Sertifika_65330-1.jpg" data-title="Elektronik">
+              <img src="assets/img/thumbs/cert-16.jpg" alt="Basic electronics certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>Elektronik</span>
+            </a>
+          </li>
+          <li class="cert" data-kind="cert">
+            <a class="cert-link" href="assets/img/ky/Teknoloji_ve_Verimlili%C4%9Fin_Anahtar%C4%B1_Yenilik%C3%A7i_Firmalar-Sertifika_65386-1.jpg" data-title="Teknoloji ve Verimlilik">
+              <img src="assets/img/thumbs/cert-17.jpg" alt="Technology and productivity certificate" loading="lazy" decoding="async">
+              <span class="cert-caption"><span class="cert-kind">Certificate</span>Teknoloji ve Verimlilik</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" id="references">
+      <div class="wrap">
+        <header class="head">
+          <p class="head-kicker">05</p>
+          <h2>References</h2>
+        </header>
+        <div class="ref-grid">
+          <article class="ref-card">
+            <span class="ref-initials" aria-hidden="true">BH</span>
+            <div>
+              <h3>Barış Hulisioğlu</h3>
+              <p class="ref-role">R&amp;D Deputy General Manager</p>
+              <p class="ref-org">Karsan Otomotiv</p>
+              <p class="ref-note">Talep üzerine telefon numarası paylaşılacaktır.</p>
+            </div>
+          </article>
+          <article class="ref-card">
+            <span class="ref-initials" aria-hidden="true">EŞ</span>
+            <div>
+              <h3>Erdinç Şenman</h3>
+              <p class="ref-role">Project Manager</p>
+              <p class="ref-org">TMMPress Bakım Onarım</p>
+              <p class="ref-note">Talep üzerine telefon numarası paylaşılacaktır.</p>
+            </div>
+          </article>
+          <article class="ref-card">
+            <span class="ref-initials" aria-hidden="true">KT</span>
+            <div>
+              <h3>Koray Tümtürk</h3>
+              <p class="ref-role">Electrical Maintenance Manager</p>
+              <p class="ref-org">Şölen Çikolata</p>
+              <p class="ref-note">Talep üzerine telefon numarası paylaşılacaktır.</p>
+            </div>
+          </article>
+          <article class="ref-card">
+            <span class="ref-initials" aria-hidden="true">İA</span>
+            <div>
+              <h3>İdris Aktaş</h3>
+              <p class="ref-role">R&amp;D Manager</p>
+              <p class="ref-org">Epik Robotik</p>
+              <p class="ref-note">Talep üzerine telefon numarası paylaşılacaktır.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-dark" id="contact">
+      <div class="wrap">
+        <header class="head">
+          <p class="head-kicker">06</p>
+          <h2>Contact</h2>
+          <p class="head-sub">You can reach me through my contact information...</p>
+        </header>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="info-row"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10"/><path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/></svg><span><strong>Location</strong>Hasanağa, Bursa, Türkiye</span></p>
+            <p class="info-row"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/></svg><span><strong>Email</strong><a href="mailto:kubrayildiz_27@hotmail.com">kubrayildiz_27@hotmail.com</a></span></p>
+            <iframe class="map" src="https://www.google.com/maps?q=Hasana%C4%9Fa+Mahallesi,+Bursa&amp;hl=en&amp;z=14&amp;output=embed" title="Map of Hasanağa, Bursa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="post">
+            <input type="hidden" name="access_key" value="c747023d-384b-4831-a26f-bb1fd1246069">
+            <input type="hidden" name="from_name" value="Portfolio Contact Form">
+            <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field-row">
+              <label>Your Name<input type="text" name="name" autocomplete="name" required></label>
+              <label>Your Email<input type="email" name="email" autocomplete="email" required></label>
+            </div>
+            <label>Subject<input type="text" name="subject" required></label>
+            <label>Message<textarea name="message" rows="7" required></textarea></label>
+            <p class="form-status" role="status" aria-live="polite"></p>
+            <button class="btn btn-solid" type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p>&copy; <span id="year">2026</span> Kübra Yıldız Aktaş</p>
+      <a href="#top" class="to-top" aria-label="Back to top"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M8 12a.5.5 0 0 0 .5-.5V5.707l2.146 2.147a.5.5 0 0 0 .708-.708l-3-3a.5.5 0 0 0-.708 0l-3 3a.5.5 0 1 0 .708.708L7.5 5.707V11.5a.5.5 0 0 0 .5.5"/></svg></a>
+    </div>
+  </footer>
+
+  <div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" aria-label="Certificate viewer">
+    <button type="button" class="viewer-btn viewer-close" aria-label="Close"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/></svg></button>
+    <button type="button" class="viewer-btn viewer-prev" aria-label="Previous"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/></svg></button>
+    <figure class="viewer-figure">
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button type="button" class="viewer-btn viewer-next" aria-label="Next"><svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/></svg></button>
+  </div>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
