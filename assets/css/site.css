@@ -364,7 +364,7 @@ body.no-scroll { overflow: hidden; }
 /* experience timeline: a taped trunk with a breakout and connector for each job */
 .timeline { padding-left: 54px; }
 .timeline::before {
-  left: 4px; width: 13px; border-radius: 6px; border: 1px solid #11161b;
+  left: 4px; top: 0; width: 13px; border-radius: 6px; border: 1px solid #11161b;
   background: repeating-linear-gradient(-62deg, #2b3138 0 5px, #4a525c 5px 6.4px);
 }
 .timeline .entry::before {
@@ -372,6 +372,7 @@ body.no-scroll { overflow: hidden; }
   background: url("../img/theme/breakout.svg") 0 0 / 40px 30px no-repeat;
 }
 .entry-when { font-family: var(--mono); letter-spacing: .02em; border-radius: 4px; border-left: 4px solid var(--accent); }
+.timeline .entry-when { border-left: 0; margin-left: 2px; }
 
 /* skill meters: insulated wires ending in a crimp terminal */
 .meter-track { height: 10px; overflow: visible; position: relative; background: #ddd8cd; box-shadow: inset 0 1px 2px rgba(0, 0, 0, .12); }
